@@ -8,59 +8,6 @@
   "tintColor": "5DA9F3",
   "apps": [
     {
-      "name": "MoviePilot",
-      "bundleIdentifier": "com.moviepilot.app",
-      "developerName": "jxxghp",
-      "localizedDescription": "在 iOS 上管理 MoviePilot 服务和 NAS 媒体库。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/moviepilot.png",
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "在 MoviePilot 网页、扫码与插件中使用相机拍照或识别二维码。",
-          "NSFaceIDUsageDescription": "用于验证你的身份以授权敏感操作或插件安全能力。",
-          "NSLocalNetworkUsageDescription": "连接你在局域网中配置的 MoviePilot 服务。",
-          "NSMicrophoneUsageDescription": "在智能助手与插件中录制语音消息或音频时使用麦克风。",
-          "NSPhotoLibraryAddUsageDescription": "将你选择保存的智能助手或插件图片存入照片图库。",
-          "NSPhotoLibraryUsageDescription": "在 MoviePilot 网页与插件中选择要上传的照片或视频。"
-        }
-      },
-      "versions": [
-        {
-          "version": "2.1.1",
-          "buildVersion": "47",
-          "date": "2026-12-05",
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.1`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **订阅卡片更简洁**：三端统一收起卡片底部按钮，搜索、文件、详情、编辑、暂停或恢复、取消订阅均可通过长按菜单操作。\n- **订阅上线时间一目了然**：显示电影上映日期或当前首个缺集的播出日期，区分即将上线、今天、已过和待定；支持剧集组、跳集和洗版进度，下拉刷新同步更新排期。\n- **三端文件管理补齐**：支持新建文件夹、文件识别、刮削、整理、批量智能重命名和删除，完善多实例隔离与操作反馈。\n- **Android 插件管理完善**：补齐原生管理菜单，修复多行配置保存和草稿丢失；插件仪表盘与自定义「我的」模块整合，移除四项展示限制。\n- **播放与电视操作修复**：修复 Android / iOS MPV 跳转、Android 章节缩略图和电视详情页遥控器焦点问题，以及鸿蒙章节缩略图鉴权续期。\n- ",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
-          "size": 53644288,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.1.0",
-          "buildVersion": "46",
-          "date": "2026-12-02",
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.0`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **播放体验全面升级**：章节列表支持 16:9 缩略图，Android 采用右侧章节抽屉，iOS 修复部分设备起播卡住与音频会话激活问题，三端补齐海报缩放与发现页视觉转场。\n- **多实例文件与整理流程**：文件浏览、媒体识别与整理支持实例级身份隔离，避免跨服务器误操作；管理员可在设置中查看服务器更新状态。\n- **插件与通知能力增强**：插件市场增加多维筛选，Android 支持通知驱动的按需刷新，iOS 通知扩展可展示海报、站点和插件图标。\n- **订阅工作台优化**：订阅编辑固定顶栏并独立滚动，搜索与筛选栏按需展开，取消操作移至表单底部独立展示；订阅文件详情支持跳转影片详情页。\n- **跨端认证与系统兼容性修复**：继续保留三端原生通行密钥、中文路径/IPv6/反代子路径规范化，以及 Har",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.0/MoviePilot-2.1.0-ios-unsigned.ipa",
-          "size": 53444096,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.0.18",
-          "buildVersion": "45",
-          "date": "2026-11-30",
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.18`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **完善三端原生通行密钥**：保持默认启用，密码登录后可在“设置 → 通行密钥”添加 App 密钥；新实例管理员可直接确认并启用当前地址，无需手工填写域名环境变量（需同步更新后端）。原生认证调用系统窗口。\n- **修复跨端认证兼容性**：HarmonyOS 将系统返回的 `clientDataJson` 转换为标准 WebAuthn 字段；统一中文路径、IDNA 域名、IPv6、百分号转义与反代子路径的实例摘要，防止入口规范化不一致导致认证失败。\n- **加强发行校验与故障提示**：检查实际鸿蒙字节码和商店域名声明，提供 iOS 最终重签身份/权限校验，并补充系统版本、密码管理器与域名关联失败提示。\n- **修复 AgentPets 自主移动失效（#120）**：移除联邦插件壳 `plugin-s",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.18/MoviePilot-2.0.18-ios-unsigned.ipa",
-          "size": 52383706,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "tintColor": "#5E5CE6"
-    },
-    {
       "name": "uYouEnhanced",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "arichornlover & Various Contributors",
@@ -232,56 +179,6 @@
           "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
           "size": 69936384,
           "minOSVersion": "16.1"
-        }
-      ]
-    },
-    {
-      "name": "TGExtra",
-      "bundleIdentifier": "ph.telegra.Telegraph",
-      "developerName": "waruhachi",
-      "localizedDescription": "A Telegram iOS Tweak",
-      "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/tgextra.png",
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.applesignin",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.carplay-messaging",
-          "com.apple.developer.icloud-container-environment",
-          "com.apple.developer.icloud-container-identifiers",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.in-app-payments",
-          "com.apple.developer.pushkit.unrestricted-voip",
-          "com.apple.developer.siri",
-          "com.apple.developer.ubiquity-kvstore-identifier",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.usernotifications.filtering",
-          "com.apple.security.application-groups",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "We need this so that you can take and share photos and videos.",
-          "NSContactsUsageDescription": "Telegram stores your contacts heavily encrypted in the cloud to let you connect with your friends across all your devices.",
-          "NSFaceIDUsageDescription": "You can use Face ID to unlock the app.",
-          "NSLocationAlwaysUsageDescription": "When you send your location to your friends, Telegram needs access to show them a map. You also need this to send locations from an Apple Watch.",
-          "NSLocationWhenInUseUsageDescription": "When you send your location to your friends, Telegram needs access to show them a map.",
-          "NSMicrophoneUsageDescription": "We need this so that you can record and share voice messages and videos with sound.",
-          "NSMotionUsageDescription": "When you send your location to your friends, Telegram needs access to show them a map.",
-          "NSPhotoLibraryAddUsageDescription": "We need this so that you can share photos and videos from your photo library.",
-          "NSPhotoLibraryUsageDescription": "We need this so that you can share photos and videos from your photo library.",
-          "NSSiriUsageDescription": "You can use Siri to send messages.",
-          "NSSpeechRecognitionUsageDescription": "We need this to transcribe audio messages on your request."
-        }
-      },
-      "versions": [
-        {
-          "version": "11.12.1",
-          "buildVersion": "30902",
-          "date": "2025-06-19",
-          "localizedDescription": "### Rootful (iphoneos-arm)\n* MD5: 7f91f35df7b05eca516c9895a27c60ce\n* SHA1: e0d8626cf2face1761e34c0d1aff76d23ebeebd3\n* SHA256: 881f7b4d98110ff5a02a14ea372e1998206071a8ce3f1842b48b0d99ffdbf352\n\n### Rootless (iphoneos-arm64)\n* MD5: 129c2fe6985679a6b5645c6c1148e0a0\n* SHA1: 814a16d1db1dc1c1f6ed27f93284fd30eaa553cd\n* SHA256: 4b3890a6d79fa4fd945783c064a620dbc70705d998e3119ee6742c1629931c93\n\n### RootHide (iphoneos-arm64e)\n* MD5: 5e9172723a9394e2e5bfaf688102dbbe\n* SHA1: b1ffe0686367e362e3a19052aa811989b4",
-          "downloadURL": "https://github.com/waruhachi/TGExtra/releases/download/release/ph.telegra.Telegraph-11.12.1-TGExtra-1.2.1.ipa",
-          "size": 76857930,
-          "minOSVersion": "12.0"
         }
       ]
     }
