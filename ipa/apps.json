@@ -1,13 +1,5 @@
 [
   {
-    "repo": "jxxghp/MoviePilot-App",
-    "overrides": {
-      "localizedDescription": "在 iOS 上管理 MoviePilot 服务和 NAS 媒体库。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/moviepilot.png",
-      "tintColor": "#5E5CE6"
-    }
-  },
-  {
     "repo": "arichornlover/uYouEnhanced",
     "sourceURL": "https://raw.githubusercontent.com/arichornlover/arichornlover.github.io/main/apps.json",
     "bundleIdentifier": "com.google.ios.youtube",
@@ -34,14 +26,6 @@
     "channel": "latest",
     "overrides": {
       "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/nuvio.png"
-    }
-  },
-  {
-    "repo": "waruhachi/TGExtra",
-    "channel": "latest",
-    "overrides": {
-      "name": "TGExtra",
-      "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/tgextra.png"
     }
   }
 ]
