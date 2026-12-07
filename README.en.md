@@ -2,23 +2,23 @@
 
 <img src="ipa/icons/idockhub.png" alt="iDockHub logo" width="96" height="96">
 
-[简体中文](README.md) · [![Update the IPA source](https://github.com/astralwaveorg/iDockHub/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/astralwaveorg/iDockHub/actions/workflows/update-ipa-source.yml)
+[简体中文](README.md) · [![Update the IPA source](https://github.com/bevelic/iDockHub/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/bevelic/iDockHub/actions/workflows/update-ipa-source.yml)
 
 iDockHub combines GitHub Releases and publisher sources in one subscription for LiveContainer and SideStore. It keeps up to three versions per app. The IPA files stay with their original hosts.
 
 ## Add the source
 
-Copy the [jsDelivr URL](https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/source.json) to load the source through the CDN:
+Copy the [jsDelivr URL](https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/source.json) to load the source through the CDN:
 
 ```text
-https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/source.json
+https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/source.json
 ```
 
 1. Open **Sources** in LiveContainer. In SideStore, open **Browse** first, then tap **Sources**.
 2. Tap **+** and paste the source URL.
 3. Confirm that you want to add the source.
 
-Use the [GitHub Raw URL](https://raw.githubusercontent.com/astralwaveorg/iDockHub/main/ipa/source.json) if the CDN is unavailable or still shows an older copy.
+Use the [GitHub Raw URL](https://raw.githubusercontent.com/bevelic/iDockHub/main/ipa/source.json) if the CDN is unavailable or still shows an older copy.
 
 <details>
 <summary>Links that open the apps</summary>
@@ -26,8 +26,8 @@ Use the [GitHub Raw URL](https://raw.githubusercontent.com/astralwaveorg/iDockHu
 GitHub README files do not make app protocol links clickable. Use these URLs in an app that supports them:
 
 ```text
-livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fastralwaveorg%2FiDockHub%40main%2Fipa%2Fsource.json
-sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fastralwaveorg%2FiDockHub%40main%2Fipa%2Fsource.json
+livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%40main%2Fipa%2Fsource.json
+sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%40main%2Fipa%2Fsource.json
 ```
 
 </details>
@@ -85,7 +85,7 @@ Use `sourceURL` to import an app. This is the entry for uYouEnhanced:
   "bundleIdentifier": "com.google.ios.youtube",
   "devices": ["iPhone", "iPad"],
   "overrides": {
-    "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/uyouenhanced.png"
+    "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/uyouenhanced.png"
   }
 }
 ```
@@ -99,7 +99,7 @@ The script checks the file header and size and skips expired downloads. If an ol
 
 ## Run the sync
 
-GitHub Actions schedules a sync every three hours. A push to `main` that changes the app list or sync code also starts a run. To start a run yourself, select **Run workflow** in [Actions](https://github.com/astralwaveorg/iDockHub/actions/workflows/update-ipa-source.yml).
+GitHub Actions schedules a sync every three hours. A push to `main` that changes the app list or sync code also starts a run. To start a run yourself, select **Run workflow** in [Actions](https://github.com/bevelic/iDockHub/actions/workflows/update-ipa-source.yml).
 
 Run this command from the repository root. Use Python 3.9 or later. You do not need to install any dependencies. Set `GITHUB_TOKEN` in your environment if you want to authenticate to the GitHub API.
 

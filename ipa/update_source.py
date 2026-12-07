@@ -30,9 +30,9 @@ SOURCE = {
     "name": "iDockHub IPA Source",
     "subtitle": "个人自维护 iOS 开源应用源",
     "description": "收录来自 GitHub Releases 和项目维护者软件源的 IPA。每 3 小时检查一次更新。",
-    "identifier": "org.astralwave.idockhub",
-    "sourceURL": "https://raw.githubusercontent.com/astralwaveorg/iDockHub/main/ipa/source.json",
-    "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/idockhub.png",
+    "identifier": "com.bevelic.idockhub",
+    "sourceURL": "https://raw.githubusercontent.com/bevelic/iDockHub/main/ipa/source.json",
+    "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/idockhub.png",
     "tintColor": "5DA9F3",
 }
 
