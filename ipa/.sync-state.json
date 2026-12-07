@@ -1,6 +1,6 @@
 {
   "arichornlover/uyouenhanced:com.google.ios.youtube": {
-    "config": "677c4a230f6441b0a0a1b3feedba901a70cd4df90eebd0efec068f44b1adc860",
+    "config": "6b5418ce59fa2fbb808437d23dd086a2122c5b189c47399a8d3c5137917545dd",
     "bundleIdentifier": "com.google.ios.youtube",
     "assets": {},
     "devices": [
@@ -9,7 +9,7 @@
     ]
   },
   "xitrix/itorrent": {
-    "config": "d4235d4c54d5940361df8435727f9e3f0712f94b68bc8ad0ca086b13ccbea39f",
+    "config": "620267f2e170b18d7aa96533b038d2460f53bb709f20454913cc84c4d4ec5779",
     "bundleIdentifier": "com.xitrix.iTorrent2",
     "assets": {
       "[817536762,\"2026-12-01T13:25:01Z\",25073464,\"sha256:28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721\"]": {
@@ -74,7 +74,7 @@
     ]
   },
   "starfallan/pilinara": {
-    "config": "df070e15de688d673fe1153fd052c3377d0d152e4b8bb57ec87184c80df84f6c",
+    "config": "a0f878ad6d86bc26e0f6af6f06f233f708da2761c5f24eb1f85b5a465ec55b06",
     "bundleIdentifier": "com.example.pilinara",
     "assets": {
       "[725787808,\"2026-11-09T01:20:00Z\",26646283,\"sha256:9641a3a86d4f5b7ffe2e7d3b5fc69327509ae9fc757544419ec8acfabfcb9dcc\"]": {
@@ -141,7 +141,7 @@
     ]
   },
   "nuviomedia/nuviomobile": {
-    "config": "ffa6ef5e42978abca2976381d7530f09d8b82adc47cf0e14a93c96c015fc36d0",
+    "config": "7cad491f9c897b2e3f81656e8d6136c30a30a83646626cf4ad58fcffe5e7c091",
     "bundleIdentifier": "com.nuvio.media",
     "assets": {
       "[774025874,\"2026-11-21T01:34:36Z\",69936384,\"sha256:3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90\"]": {
@@ -157,6 +157,30 @@
         "privacy": {
           "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
         },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      }
+    },
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
+  },
+  "yfgqh/gitvault": {
+    "config": "c659a3af502900b355b1028a7731a69fc90a236a1e394ba8c182385723a1d1dc",
+    "bundleIdentifier": "com.yfgqh.gitvault",
+    "assets": {
+      "[804735720,\"2026-11-28T13:51:02Z\",2677959,\"sha256:74382f904a35723931f56b1ba5ae01401deac9f0ec8204d045f794bfc7cacbfb\"]": {
+        "bundleIdentifier": "com.yfgqh.gitvault",
+        "version": "3.7.1",
+        "buildVersion": "53",
+        "name": "GitVault",
+        "minOSVersion": "16.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {},
         "entitlements": [],
         "needsEntitlementsOverride": false
       }

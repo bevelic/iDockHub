@@ -12,7 +12,7 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "arichornlover & Various Contributors",
       "localizedDescription": "uYou is the best tweak for the YouTube app. uYouEnhanced is a modified version of qnblackcat's uYouPlus & MiRO92's uYou with even more features. Additional features include customizable UI, enhanced video controls, and more.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/uyouenhanced.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/uyouenhanced.png",
       "tintColor": "#e81e8a",
       "appPermissions": {
         "privacy": {
@@ -73,7 +73,7 @@
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
       "localizedDescription": "Torrent client for iOS 16+",
-      "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/itorrent.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/itorrent.png",
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups",
@@ -118,7 +118,7 @@
       "bundleIdentifier": "com.example.pilinara",
       "developerName": "Starfallan",
       "localizedDescription": "PiliPlus 的第三方Fork版本，做了一些自用改动",
-      "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/pilinara.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/pilinara.png",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -163,7 +163,7 @@
       "bundleIdentifier": "com.nuvio.media",
       "developerName": "NuvioMedia",
       "localizedDescription": "Official Nuvio Mobile Repository",
-      "iconURL": "https://cdn.jsdelivr.net/gh/astralwaveorg/iDockHub@main/ipa/icons/nuvio.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/nuvio.png",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -179,6 +179,28 @@
           "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
           "size": 69936384,
           "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
+      "name": "GitVault",
+      "bundleIdentifier": "com.yfgqh.gitvault",
+      "developerName": "yfgqh",
+      "localizedDescription": "GitVault - GitHub curated for Chinese developers (SwiftUI + SwiftData)",
+      "iconURL": "https://cdn.jsdelivr.net/gh/yfgqh/gitvault@main/GitVault/Resources/Assets.xcassets/AppLogo.imageset/AppLogo.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "3.7.1",
+          "buildVersion": "53",
+          "date": "2026-11-28",
+          "localizedDescription": "## GitVault 3.7.1\n\n### 移除\n- 删除「收藏库体检」功能：工具区入口与整个页面一并移除\n\n### 当前「我的 → 工具」保留四项\n- Star 同步\n- 成就徽章\n- 离线搜索\n- 分享收藏夹\n\n### 说明\n- 最低支持 iOS 16.0\n- 收藏数据不受影响：文件夹、笔记、四态标记都还在\r\n",
+          "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
+          "size": 2677959,
+          "minOSVersion": "16.0"
         }
       ]
     }
