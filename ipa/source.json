@@ -203,6 +203,59 @@
           "minOSVersion": "16.0"
         }
       ]
+    },
+    {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/dshgo.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+          "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+          "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+          "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+          "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+          "NSMicrophoneUsageDescription": "Used for voice input.",
+          "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+          "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.7.0",
+          "buildVersion": "1",
+          "date": "2026-12-05",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.7.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.7.0/dsh-go-1.7.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
+          "size": 137297465,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.6.0",
+          "buildVersion": "1",
+          "date": "2026-11-30",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need ",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
+          "size": 136827035,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.5.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need ",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
+          "size": 134404222,
+          "minOSVersion": "15.0"
+        }
+      ]
     }
   ],
   "news": []

@@ -34,5 +34,12 @@
     "overrides": {
       "iconURL": "https://cdn.jsdelivr.net/gh/yfgqh/gitvault@main/GitVault/Resources/Assets.xcassets/AppLogo.imageset/AppLogo.png"
     }
+  },
+  {
+    "repo": "ccch1mneyyy/dsh-Go",
+    "assetPattern": "*-ios-unsigned.ipa",
+    "overrides": {
+      "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/dshgo.png"
+    }
   }
 ]
