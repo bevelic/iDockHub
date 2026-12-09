@@ -130,6 +130,15 @@
       },
       "versions": [
         {
+          "version": "2.2.1",
+          "buildVersion": "6286",
+          "date": "2026-12-09",
+          "localizedDescription": "## 2.2.1 -[Tsaritsa] - 2026-12-09\n\n本版新增支持对评论区用户名使用关键词和正则进行屏蔽，方便过滤刷屏与广告账号。其余 fork 重点改动集中在播放与可控性：全屏播放器支持自定义布局编辑，宽屏播放页可以拖调双栏比例；弹幕个人屏蔽新增总开关且改动后即时生效，缓存视频也补上了弹幕密度进度条；推荐流支持设置单次加载上限，并新增 Linux arm64 构建。上游这轮合入了 2.2.1，带来粉丝勋章管理、直播在线心跳和离线视频音量均衡。修的问题里比较要紧的是实时音量增强与音量模式隔离、多账号续播与加载期间手动跳转被覆盖、听视频返回详情页进度不同步，以及桌面端全屏/最大化窗口配置污染与 Linux 状态栏遮挡。\n\n### Added\n\n- **全屏播放器布局编辑**：视频全屏状态下，播放器三点菜单新增「编辑布局」入口，可在预览界面拖拽调整顶部栏、操作栏（点赞/投币/收藏/缓存/分享）、底部控制栏与左右侧栏（锁定/截图，支持左右互换）的控件顺序，或点击切换各控件与时间、电量、观看人数、弹幕数的显隐，并支持恢复默认布局。首次使用自动迁移原有相关开关设置，启用自定义布局",
+          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1%2B6286.ipa",
+          "size": 26751816,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.2.0",
           "buildVersion": "6231",
           "date": "2026-11-09",
@@ -145,15 +154,6 @@
           "localizedDescription": "小更新：\r\n将离线缓存模块完全重构，跟随上游的相关改动，但是新增了手动文件夹和相关功能\r\n修复了部分番剧因为存在智能修复画质导致播放失败的问题\r\n同步了上游的最新修改，如新增评论的直接跳转等，详细可自行查看上游的更新日志\r\n\r\n**Full Changelog**: https://github.com/Starfallan/PiliNara/compare/2.1.6...2.6.1.1",
           "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.1.6.1/PiliNara_ios_2.1.6%2B6077.ipa",
           "size": 25967643,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.1.6",
-          "buildVersion": "6057",
-          "date": "2026-10-15",
-          "localizedDescription": "## 2.1.6 -[Arcane] - 2026-10-15\r\n\r\n更新了！新版本支持没开播时也能进房看封面、收发弹幕，UP 主页和官方一致新增入口。缓存这边，从下载面板存的合集会按合集原顺序排列，离线播放也能用缓存下来的片段跳过片头。设置里新增「锁定后禁止重力感应旋转」，iOS 补上了系统画中画。上游也更新了非常多，番剧多季切换、离线合集分组、我的页可配置卡片、自定义 buvid、转发时同时评论等，桌面端窗口与托盘换成 nativeapi。修的问题里比较要紧的是同视频复用导致的黑屏、开启关键词过滤后综合搜索异常，以及弹幕数与高能进度条互相取消。\r\n\r\n### Added\r\n- **未开播直播间进入聊天室**：主播未开播或正在轮播时不再被拦住，可进房看封面、收弹幕、发弹幕，历史记录也能进入；没有播放器时播放区显示封面与「直播未开始」，聊天列表与发送栏保持不变。（#3033）\r\n- **锁定后禁止重力感应旋转**：全屏锁定后横屏视频不再随设备方向左右翻转。播放设置新增独立开关，默认关闭。\r\n- **缓存合集按合集原顺序排列**：从下载面板缓存合集视频时，自动创建的文件夹默认按合集本身的",
-          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.1.6/PiliNara_ios_2.1.6%2B6057.ipa",
-          "size": 25925763,
           "minOSVersion": "15.0"
         }
       ]
@@ -229,6 +229,15 @@
       },
       "versions": [
         {
+          "version": "1.8.0",
+          "buildVersion": "1",
+          "date": "2026-12-09",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
+          "size": 138657614,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.7.0",
           "buildVersion": "1",
           "date": "2026-12-05",
@@ -244,15 +253,6 @@
           "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.6.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.6.0/dsh-go-1.6.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need ",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
           "size": 136827035,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.5.0",
-          "buildVersion": "1",
-          "date": "2026-11-29",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.5.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.5.0/dsh-go-1.5.0-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need ",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
-          "size": 134404222,
           "minOSVersion": "15.0"
         }
       ]

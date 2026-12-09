@@ -40,10 +40,10 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%
 | --- | --- | --- | --- | --- |
 | uYouEnhanced | 21.38.2 | iPhone / iPad | 2026-12-07 | [Publisher source](https://raw.githubusercontent.com/arichornlover/arichornlover.github.io/main/apps.json) |
 | iTorrent | 2.3.0 | iPhone / iPad | 2026-12-01 | [GitHub Releases](https://github.com/XITRIX/iTorrent/releases) |
-| PiliNara | 2.2.0 | iPhone / iPad | 2026-11-09 | [GitHub Releases](https://github.com/Starfallan/PiliNara/releases) |
+| PiliNara | 2.2.1 | iPhone / iPad | 2026-12-09 | [GitHub Releases](https://github.com/Starfallan/PiliNara/releases) |
 | Nuvio | 1.0.1 | iPhone / iPad | 2026-11-21 | [GitHub Releases](https://github.com/NuvioMedia/NuvioMobile/releases) |
 | GitVault | 3.7.1 | iPhone / iPad | 2026-11-28 | [GitHub Releases](https://github.com/yfgqh/gitvault/releases) |
-| DSH Go | 1.7.0 | iPhone / iPad | 2026-12-05 | [GitHub Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
+| DSH Go | 1.8.0 | iPhone / iPad | 2026-12-09 | [GitHub Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
 
 <!-- APPS_TABLE_END -->
 
